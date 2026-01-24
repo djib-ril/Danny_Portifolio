@@ -393,7 +393,7 @@ export default function App() {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Phone</h3>
-                      <p className="text-gray-600 dark:text-gray-400">+250 XXX XXX XXX</p>
+                      <p className="text-gray-600 dark:text-gray-400">+250 798644395</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
