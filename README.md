@@ -1,7 +1,7 @@
 
   # Danny Portifolio
 
-  This is a code bundle for Danny Portifolio. The original project is available at https://www.figma.com/design/sxwThvD49s0aV3eAFDC0st/Danny-Portifolio.
+  This is the project for made by using tailwind and typescript and react.
 
   ## Running the code
 
