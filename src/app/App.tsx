@@ -384,7 +384,7 @@ export default function App() {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Email</h3>
-                      <p className="text-gray-600 dark:text-gray-400">danny.hagenimana@email.com</p>
+                      <p className="text-gray-600 dark:text-gray-400">dannyhagenimana4@gmail.com</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
